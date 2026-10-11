@@ -1,6 +1,6 @@
 # Filipe Carboni Fim
 
-Civil engineer building software.
+Civil engineer, software developer and founder of [Versortech](https://www.versorengenharia.com.br/versortech).
 
 I spent more than ten years working in construction and infrastructure. These days, most of my time goes into software.
 
@@ -12,7 +12,7 @@ I also work with **Swift**. Python has been part of my toolkit for years.
 
 ### Engineering software
 
-A lot of my projects come from problems I already know from engineering.
+Through Versortech, I build software for engineering and business workflows. A lot of these projects come from problems I've encountered in my own engineering work.
 
 I've built tools for structural calculations, technical standards, documentation, real estate valuation and engineering workflows.
 
