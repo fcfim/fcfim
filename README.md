@@ -1,6 +1,6 @@
 # Filipe Carboni Fim
 
-Civil engineer, software developer and founder of [Versortech](https://www.versorengenharia.com.br/versortech).
+Civil engineer, software developer and founder of [versortech](https://www.versorengenharia.com.br/versortech).
 
 I spent more than ten years working in construction and infrastructure. These days, most of my time goes into software.
 
