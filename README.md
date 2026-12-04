@@ -18,6 +18,11 @@ I've built tools for structural calculations, technical standards, documentation
 
 I like this kind of software. The rules need to be explicit, the edge cases are usually real, and getting the result almost right isn't enough.
 
+- **Versortech Structures.** Structural and foundation design. The foundation modules are in use on Versor projects. The other modules are in R&D.
+- **Versortech Water.** Water supply network simulation. It is in field testing.
+
+Neither is open to the public yet.
+
 ### Developer tools
 
 I tend to build tools when something in my own workflow bothers me enough.
@@ -26,18 +31,16 @@ Lately I've been working on Codex usage monitoring, diagnostics, desktop integra
 
 Most of these start small. Sometimes they don't stay small.
 
-### Data and education
+## Games and other stuff
 
-I've also built tools for study planning, performance analysis and adaptive learning.
+I've made independent RPG games since 2019, with a break in recent years. I started in Python. These days I write them in TypeScript and JavaScript, and they run in the browser.
 
-There's a lot of data involved, a lot of rules, and plenty of room to make the workflow better.
+As a side project, I'm building my own game engine in Rust.
 
-## Other stuff
-
-I still spend some time on simulation, procedural generation, networking and game systems, mostly through side projects and technical experiments.
+I also do some random side projects and experiments, mostly around simulation, procedural generation and networking.
 
 ## Engineering
 
 I also run [Versor Engenharia](https://versorengenharia.com.br), where I work with technical design, construction, inspections, structural assessment, property regularization and standards compliance.
 
-[LinkedIn](https://linkedin.com/in/filipefim)
+[LinkedIn](https://www.linkedin.com/in/fcfim) · [X](https://x.com/fcfimdev) · [Versortech](https://versortech.dev)
