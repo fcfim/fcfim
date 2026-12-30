@@ -2,6 +2,27 @@
 
 Civil engineer, software developer, and founder of [versortech](https://versortech.dev).
 
+<!-- branchcat:start -->
+<p>
+  <a href="./branchcat/README.md#gh-dark-mode-only">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./branchcat/activity-dots-dark-small.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./branchcat/activity-dots-dark.svg">
+      <source media="(max-width: 620px)" srcset="./branchcat/activity-dots-dark-small-animated.svg">
+      <img src="./branchcat/activity-dots-dark-animated.svg#gh-dark-mode-only" width="744" alt="Merged pull requests in public projects, shared on BranchCat. Oct 8 – Dec 30, 2026 (UTC). 0 merged.">
+    </picture>
+  </a>
+  <a href="./branchcat/README.md#gh-light-mode-only">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./branchcat/activity-dots-light-small.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./branchcat/activity-dots-light.svg">
+      <source media="(max-width: 620px)" srcset="./branchcat/activity-dots-light-small-animated.svg">
+      <img src="./branchcat/activity-dots-light-animated.svg#gh-light-mode-only" width="744" alt="Merged pull requests in public projects, shared on BranchCat. Oct 8 – Dec 30, 2026 (UTC). 0 merged.">
+    </picture>
+  </a>
+</p>
+<!-- branchcat:end -->
+
 After more than ten years in construction and infrastructure, most of my time now goes into software. Day to day I write **Rust** and **TypeScript**, mostly on **Cloudflare**, along with **Next.js** and **PostgreSQL**. I also work with **Swift** and have kept **Python** in my toolkit for years. Since most of my projects are solo, I usually handle the whole stack: UI, application logic, data, deployment, and infra.
 
 ## Open source
