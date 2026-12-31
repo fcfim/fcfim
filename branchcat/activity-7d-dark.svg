@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="744" height="204" viewBox="0 0 744 204" role="img">
-<title>Merged pull requests in public projects, shared on BranchCat. Oct 9 – Dec 31, 2026 (UTC). 0 merged.</title>
-<desc>Twelve bars of seven UTC days each, ending on the snapshot day. Counts only merged pull requests in public projects that the owner chose to share on BranchCat. A dated copy that does not update.</desc>
+<title>Contributions in public and private projects, shared on BranchCat. Dec 25 – Dec 31, 2026 (UTC). 126 in total.</title>
+<desc>Seven bars of one UTC day each, ending on the snapshot day. Counts commits, pull requests and issues in public and private projects that the owner chose to share on BranchCat. Private projects enter only as daily totals, without names. A dated copy that does not update.</desc>
 <defs>
 <linearGradient id="bc-sky-dw"><stop stop-color="#66b4ff" stop-opacity="0"/><stop offset="1" stop-color="#66b4ff" stop-opacity=".12"/></linearGradient>
 <clipPath id="bc-edges-dw"><rect x="1" y="1" width="742" height="202" rx="15"/></clipPath>
@@ -80,16 +80,17 @@
 </svg>
 </g></g>
 <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" fill="#f0f6fc">
-<text x="26" y="36" font-size="18" font-weight="600">Merged pull requests</text>
-<text x="528" y="36" text-anchor="end" font-size="14" fill="#adbdd1">Oct 9 – Dec 31, 2026 · UTC</text>
+<text x="26" y="36" font-size="18" font-weight="600">Contributions</text>
+<text x="528" y="36" text-anchor="end" font-size="14" fill="#adbdd1">Dec 25 – Dec 31, 2026 · UTC</text>
 <g transform="translate(26 0)">
-<text y="100" font-size="42" font-weight="680" letter-spacing="-1.6">0</text>
-<rect y="115" width="9" height="9" rx="2" fill="#66b4ff"/>
-<text x="14" y="125" font-size="15" fill="#adbdd1">In public projects</text>
+<text y="96" font-size="42" font-weight="680" letter-spacing="-1.6">126</text>
+<rect y="109" width="9" height="9" rx="2" fill="#66b4ff"/><text x="14" y="118" font-size="13" fill="#adbdd1">Public · 0</text>
+<rect x="0" y="125" width="9" height="9" rx="2" fill="#b598ff"/><text x="14" y="134" font-size="13" fill="#adbdd1">Private · 126</text>
+<g transform="translate(-1 138)"><path transform="scale(.94)" fill="#a371f7" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/><text x="20" y="12" font-size="13" fill="#adbdd1">26 merged PRs</text></g>
 </g>
-<text x="26" y="169" font-size="15" font-weight="650" letter-spacing="-.3">Shared on BranchCat</text>
+<text x="26" y="176" font-size="15" font-weight="650" letter-spacing="-.3">Shared on BranchCat</text>
 <g stroke="#303e52" stroke-dasharray="3 4"><path d="M224 66h310M224 106h310"/></g>
 <path d="M224 146h310" stroke="#303e52"/>
-<text x="236.92" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Oct 9</text><text x="314.42" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Oct 30</text><text x="391.92" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Nov 20</text><text x="469.42" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 11</text><text x="379" y="124" fill="#adbdd1" font-size="13" text-anchor="middle">No shared merges in this period</text>
+<text x="246.14" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 25</text><path d="M277.93 146v-77q0 -3 3 -3h19q3 0 3 3v77Z" fill="#b598ff"/><text x="290.43" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 26</text><path d="M322.21 146v-13q0 -3 3 -3h19q3 0 3 3v13Z" fill="#b598ff"/><text x="334.71" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 27</text><path d="M366.5 146v-10.71q0 -3 3 -3h19q3 0 3 3v10.71Z" fill="#b598ff"/><text x="379" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 28</text><path d="M410.79 146v-14.14q0 -3 3 -3h19q3 0 3 3v14.14Z" fill="#b598ff"/><text x="423.29" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 29</text><path d="M455.07 146v-14.14q0 -3 3 -3h19q3 0 3 3v14.14Z" fill="#b598ff"/><text x="467.57" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 30</text><text x="511.86" y="164" fill="#adbdd1" font-size="12" text-anchor="middle">Dec 31</text><text x="224" y="59" fill="#adbdd1" font-size="12">Busiest day · 70</text>
 </g>
 </svg>

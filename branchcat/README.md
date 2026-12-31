@@ -4,39 +4,46 @@ Exported from BranchCat on 2026-12-31 (UTC). This folder is a dated copy. It doe
 
 ## Activity chart
 
-<a href="./activity-dark.svg#gh-dark-mode-only">
+<a href="./activity-7d-dark.svg#gh-dark-mode-only">
   <picture>
-    <source media="(max-width: 620px)" srcset="./activity-dark-small.svg">
-    <img src="./activity-dark.svg#gh-dark-mode-only" width="744" alt="Merged pull requests in public projects, shared on BranchCat. Oct 9 – Dec 31, 2026 (UTC). 0 merged.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./activity-7d-dark-small.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./activity-7d-dark.svg">
+    <source media="(max-width: 620px)" srcset="./activity-7d-dark-small-animated.svg">
+    <img src="./activity-7d-dark-animated.svg#gh-dark-mode-only" width="744" alt="Contributions in public and private projects, shared on BranchCat. Dec 25 – Dec 31, 2026 (UTC). 126 in total.">
   </picture>
 </a>
-<a href="./activity-light.svg#gh-light-mode-only">
+<a href="./activity-7d-light.svg#gh-light-mode-only">
   <picture>
-    <source media="(max-width: 620px)" srcset="./activity-light-small.svg">
-    <img src="./activity-light.svg#gh-light-mode-only" width="744" alt="Merged pull requests in public projects, shared on BranchCat. Oct 9 – Dec 31, 2026 (UTC). 0 merged.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./activity-7d-light-small.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./activity-7d-light.svg">
+    <source media="(max-width: 620px)" srcset="./activity-7d-light-small-animated.svg">
+    <img src="./activity-7d-light-animated.svg#gh-light-mode-only" width="744" alt="Contributions in public and private projects, shared on BranchCat. Dec 25 – Dec 31, 2026 (UTC). 126 in total.">
   </picture>
 </a>
 
-- **What it counts.** Merged pull requests in public projects that the profile owner chose to share on BranchCat. Private work and unshared pull requests are left out.
-- **Period.** Oct 9 – Dec 31, 2026, in UTC. Twelve bars of seven days each, ending on the export day. Each pull request counts on the UTC day it was merged.
-- **Total.** 0 merged.
-- **Limit.** A shared selection holds at most 100 merged pull requests in this period.
-- **Files.** [activity-light.svg](./activity-light.svg), [activity-dark.svg](./activity-dark.svg), [activity-light-small.svg](./activity-light-small.svg), [activity-dark-small.svg](./activity-dark-small.svg)
+- **What it counts.** Commits, pull requests and issues in public and private projects that the profile owner chose to share on BranchCat. Private projects enter only as daily totals: no names, titles or links.
+- **Period.** Dec 25 – Dec 31, 2026, in UTC. Seven bars of one UTC day each, ending on the export day. Each contribution counts on its own UTC day.
+- **Total.** 126 contributions, of which 26 merged pull requests.
+- **Files.** [activity-7d-light.svg](./activity-7d-light.svg), [activity-7d-dark.svg](./activity-7d-dark.svg), [activity-7d-light-small.svg](./activity-7d-light-small.svg), [activity-7d-dark-small.svg](./activity-7d-dark-small.svg), [activity-7d-light-animated.svg](./activity-7d-light-animated.svg), [activity-7d-dark-animated.svg](./activity-7d-dark-animated.svg), [activity-7d-light-small-animated.svg](./activity-7d-light-small-animated.svg), [activity-7d-dark-small-animated.svg](./activity-7d-dark-small-animated.svg)
+- **Motion.** Pingo moves in the `-animated` files. People who asked their system for less motion get the still ones.
 
-| Week (UTC) | Merged |
+| Day (UTC) | Contributions |
 | --- | ---: |
-| 2026-10-09 to 2026-10-15 | 0 |
-| 2026-10-16 to 2026-10-22 | 0 |
-| 2026-10-23 to 2026-10-29 | 0 |
-| 2026-10-30 to 2026-11-05 | 0 |
-| 2026-11-06 to 2026-11-12 | 0 |
-| 2026-11-13 to 2026-11-19 | 0 |
-| 2026-11-20 to 2026-11-26 | 0 |
-| 2026-11-27 to 2026-12-03 | 0 |
-| 2026-12-04 to 2026-12-10 | 0 |
-| 2026-12-11 to 2026-12-17 | 0 |
-| 2026-12-18 to 2026-12-24 | 0 |
-| 2026-12-25 to 2026-12-31 | 0 |
+| 2026-12-25 | 0 |
+| 2026-12-26 | 70 |
+| 2026-12-27 | 14 |
+| 2026-12-28 | 12 |
+| 2026-12-29 | 15 |
+| 2026-12-30 | 15 |
+| 2026-12-31 | 0 |
+
+## Founder
+
+<img src="./founder.svg" width="96" height="96" alt="Founder badge">
+
+- **Criteria.** Started BranchCat and gave Pingo a home.
+- **Awarded.** 2026-12-29 (UTC).
+- **File.** [founder.svg](./founder.svg)
 
 ## About this copy
 
